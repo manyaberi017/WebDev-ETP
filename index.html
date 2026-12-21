@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Student Result Management System</h1>
+    <p class="sub">School Academic Office – Examination Results</p>
+
+    <div class="form-box">
+        <h2>Enter Student Marks</h2>
+
+        <form id="studentForm">
+            <input type="text" id="name" placeholder="Student Name" required>
+            <input type="text" id="roll" placeholder="Roll Number" required>
+
+            <input type="number" id="english" placeholder="English" min="0" max="100" required>
+            <input type="number" id="math" placeholder="Mathematics" min="0" max="100" required>
+            <input type="number" id="science" placeholder="Science" min="0" max="100" required>
+            <input type="number" id="social" placeholder="Social Studies" min="0" max="100" required>
+            <input type="number" id="computer" placeholder="Computer" min="0" max="100" required>
+
+            <button type="submit" id="saveBtn">Add Student</button>
+            <button type="button" onclick="resetForm()">Clear</button>
+        </form>
+    </div>
+
+    <h2>Class Summary</h2>
+
+    <div class="summary">
+        <div class="card">Students
+            <h2 id="count">0</h2>
+        </div>
+        <div class="card">Class Average
+            <h2 id="average">0%</h2>
+        </div>
+        <div class="card">Topper
+            <h2 id="topper">--</h2>
+        </div>
+        <div class="card">Pass Students
+            <h2 id="passed">0</h2>
+        </div>
+    </div>
+
+    <h2>Student Result Sheet</h2>
+
+    <div class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>Rank</th>
+                    <th>Name</th>
+                    <th>Roll No.</th>
+                    <th>English</th>
+                    <th>Math</th>
+                    <th>Science</th>
+                    <th>Social</th>
+                    <th>Computer</th>
+                    <th>Total</th>
+                    <th>Percentage</th>
+                    <th>Grade</th>
+                    <th>Result</th>
+                    <th class="actions">Actions</th>
+                </tr>
+            </thead>
+            <tbody id="resultTable"></tbody>
+        </table>
+    </div>
+    <button onclick="window.print()">Print Report</button>
+    <script src="script.js"></script>
+</body>
+</html>
